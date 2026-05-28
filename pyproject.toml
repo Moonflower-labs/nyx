@@ -3,28 +3,27 @@ name = "nyx-toolkit"
 version = "0.1.1"
 description = "Modular security toolkit for recon, scanning, and HTTP inspection."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
-    { name = "Moonflower-labs", email = "134706556+Moonflower-labs@users.noreply.github.com" }
+  { name = "Moonflower-labs", email = "134706556+Moonflower-labs@users.noreply.github.com" },
 ]
 keywords = ["security", "scanner", "recon", "pentesting", "network", "cli"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Environment :: Console",
-    "Intended Audience :: Developers",
-    "Intended Audience :: Information Technology",
-    "Intended Audience :: System Administrators",
-    "License :: OSI Approved :: MIT License",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.13",
-    "Topic :: Security",
-    "Topic :: System :: Networking",
-    "Topic :: Internet",
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: System Administrators",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: System :: Networking",
+  "Topic :: Internet",
 ]
 requires-python = ">=3.13"
-dependencies = [
-    "dnspython>=2.8.0",
-]
+dependencies = ["dnspython>=2.8.0"]
 
 [project.urls]
 Homepage = "https://github.com/Moonflower-labs/nyx"
@@ -42,7 +41,4 @@ module-name = "nyx"
 nyx = "nyx.cli:main"
 
 [dependency-groups]
-dev = [
-    "pytest>=9.0.3",
-    "pytest-cov>=7.1.0",
-]
+dev = ["pytest>=9.0.3", "pytest-cov>=7.1.0"]
